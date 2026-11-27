@@ -1,0 +1,52 @@
+{
+  "title": "Website Tech Stack & Ad Pixel Detector Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs or Domains",
+      "type": "array",
+      "description": "List of company websites or domains to scan (e.g., shopify.com, https://www.hubspot.com).",
+      "editor": "stringList",
+      "default": [
+        "https://www.shopify.com",
+        "https://www.hubspot.com",
+        "https://www.stripe.com",
+        "https://www.webflow.com",
+        "https://www.figma.com"
+      ],
+      "prefill": [
+        "https://www.shopify.com",
+        "https://www.hubspot.com",
+        "https://www.stripe.com",
+        "https://www.webflow.com",
+        "https://www.figma.com"
+      ]
+    },
+    "onlyWithAdPixels": {
+      "title": "Only Websites Running Ad Pixels",
+      "type": "boolean",
+      "description": "Return only websites where at least one advertising pixel (Meta, Google Ads, TikTok, LinkedIn, etc.) is detected.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Requests",
+      "type": "integer",
+      "description": "Number of websites to scan in parallel (1 to 20).",
+      "editor": "number",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutSeconds": {
+      "title": "Request Timeout (Seconds)",
+      "type": "integer",
+      "description": "HTTP request timeout per website in seconds.",
+      "editor": "number",
+      "default": 20,
+      "minimum": 5,
+      "maximum": 60
+    }
+  }
+}

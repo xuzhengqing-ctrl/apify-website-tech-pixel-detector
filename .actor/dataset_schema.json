@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "title": "Detected Tech Stack & Pixels",
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "statusCode",
+          "hasAdPixels",
+          "adPixels",
+          "analytics",
+          "cmsEcommerce",
+          "crmMarketing",
+          "cdnHosting",
+          "totalDetected"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

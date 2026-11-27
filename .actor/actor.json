@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "apify-website-tech-pixel-detector",
+  "title": "Website Tech Stack & Ad Pixel Detector",
+  "description": "Detect advertising pixels, analytics tags, CMS, e-commerce platforms, CRM chat widgets, and hosting providers across any list of websites without proxies.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

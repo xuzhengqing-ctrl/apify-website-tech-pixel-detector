@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website Tech Stack & Ad Pixel Detector Output",
+  "type": "object",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Detected Tech Stack & Pixels",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
